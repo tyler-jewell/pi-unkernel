@@ -11,4 +11,5 @@ Changes on top of [pithings/unkernel](https://github.com/pithings/unkernel) in [
 
 ### Added
 
+- `.pi/` is the version-controlled home for the Pi extensions, setup, agents, skills, and MCP this fork uses with unkernel. It is empty.
 - AGENTS.md now says to record every change on top of unkernel in this file, and to rebase this fork onto unkernel at the start of every session, read what landed, and check whether it affects us.
