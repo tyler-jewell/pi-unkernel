@@ -1,5 +1,12 @@
 # AGENTS.md
 
+## Fork
+
+This tree is [tyler-jewell/pi-unkernel](https://github.com/tyler-jewell/pi-unkernel), forked from [pithings/unkernel](https://github.com/pithings/unkernel).
+
+- Record every change on top of unkernel in [FORKED.md](FORKED.md), newest first.
+- At the start of every session, rebase this fork onto `pithings/unkernel` `main`. Read the commits that arrived. Decide whether they affect this fork before changing anything else.
+
 unkernel runs Linux 7.3, compiled to a single wasm module (`arch/wasm` with an
 MMU), in Node 24 or a browser with JSPI. User space is unmodified aarch64
 Linux ELF (ARMv8.0-A with FP, AdvSIMD and the crypto, CRC32 and LSE
